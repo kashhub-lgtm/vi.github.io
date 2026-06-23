@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Love Letter ❤️</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(-45deg,#ff0844,#ff4e50,#ff99ac,#ff6a88);
+background-size:400% 400%;
+animation:bg 8s infinite ease;
+font-family:Arial;
+color:white;
+overflow:hidden;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.box{
+width:80%;
+max-width:500px;
+background:rgba(255,255,255,0.15);
+padding:25px;
+border-radius:20px;
+text-align:center;
+backdrop-filter:blur(10px);
+box-shadow:0 0 25px rgba(255,255,255,0.3);
+}
+
+h2{
+margin-bottom:15px;
+}
+
+#text{
+min-height:200px;
+font-size:18px;
+line-height:28px;
+text-align:left;
+white-space:pre-line;
+}
+
+button{
+margin-top:20px;
+padding:10px 25px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff2d55;
+font-weight:bold;
+cursor:pointer;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>💌 For You</h2>
+
+<p id="text"></p>
+
+<button onclick="nextPage()">Next ❤️</button>
+
+</div>
+
+<script>
+
+/* 👉 YOUR ORIGINAL POETRY (NOT CHANGED) */
+let message = `
+Dear V ❤️
+
+You are the most beautiful part of my life.
+
+Every heartbeat whispers your name...
+
+Forever Yours ❤️
+`;
+
+let i = 0;
+
+function typeWriter(){
+
+if(i < message.length){
+document.getElementById("text").innerHTML += message.charAt(i);
+i++;
+setTimeout(typeWriter,40);
+}
+
+}
+
+typeWriter();
+
+function nextPage(){
+window.location.href="page3.html";
+}
+
+</script>
+
+</body>
+</html>

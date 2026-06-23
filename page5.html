@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Final Page ❤️</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Arial;
+text-align:center;
+color:white;
+overflow:hidden;
+background:linear-gradient(45deg,#ff0080,#ff8c00,#00ff88,#00c3ff);
+animation:bg 6s infinite linear;
+}
+
+/* moving color effect */
+@keyframes bg{
+0%{filter:hue-rotate(0deg);}
+100%{filter:hue-rotate(360deg);}
+}
+
+.box{
+max-width:600px;
+padding:20px;
+}
+
+h1{
+font-size:55px;
+text-shadow:0 0 20px white;
+}
+
+p{
+font-size:20px;
+margin-top:10px;
+}
+
+/* floating hearts */
+.heart{
+position:absolute;
+top:100%;
+font-size:20px;
+animation:floatUp 6s linear infinite;
+}
+
+@keyframes floatUp{
+0%{transform:translateY(0);opacity:1;}
+100%{transform:translateY(-120vh);opacity:0;}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>❤️ The End ❤️</h1>
+
+<p>Thank you for reading my feelings 💖</p>
+
+<p>Forever Yours ✨</p>
+
+</div>
+
+<script>
+
+/* floating hearts */
+for(let i=0;i<30;i++){
+
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="❤️";
+
+h.style.left=Math.random()*100+"vw";
+h.style.animationDuration=(3+Math.random()*5)+"s";
+h.style.fontSize=(15+Math.random()*20)+"px";
+
+document.body.appendChild(h);
+
+}
+
+</script>
+
+</body>
+</html>

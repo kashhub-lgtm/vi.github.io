@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Page 3 ❤️</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(-45deg,#ff0844,#ff4e50,#ff99ac,#ff6a88);
+background-size:400% 400%;
+animation:bg 8s infinite ease;
+font-family:Arial;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* Center text */
+.center{
+text-align:center;
+color:white;
+z-index:2;
+}
+
+h1{
+font-size:40px;
+text-shadow:0 0 20px white;
+}
+
+button{
+padding:10px 25px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff2d55;
+font-weight:bold;
+cursor:pointer;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+/* Roses */
+.rose{
+position:absolute;
+top:-50px;
+font-size:25px;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-100px) rotate(0deg);
+}
+100%{
+transform:translateY(110vh) rotate(360deg);
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="center">
+<h1>💖 Love is in the Air</h1>
+<button onclick="nextPage()">Next ❤️</button>
+</div>
+
+<script>
+
+/* 🌹 Roses generate */
+for(let i=0;i<25;i++){
+
+let r=document.createElement("div");
+r.className="rose";
+r.innerHTML="🌹";
+
+r.style.left=Math.random()*100+"vw";
+r.style.animationDuration=(3+Math.random()*5)+"s";
+r.style.fontSize=(20+Math.random()*20)+"px";
+
+document.body.appendChild(r);
+
+}
+
+/* next page */
+function nextPage(){
+window.location.href="page4.html";
+}
+
+</script>
+
+</body>
+</html>

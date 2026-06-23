@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Hey V ❤️</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(-45deg,#ff0844,#ff4e50,#ff99ac,#ff6a88);
+background-size:400% 400%;
+animation:bg 8s infinite ease;
+font-family:Arial;
+overflow:hidden;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.card{
+text-align:center;
+color:white;
+}
+
+h1{
+font-size:60px;
+margin:0;
+text-shadow:0 0 20px white;
+}
+
+p{
+font-size:18px;
+opacity:0.9;
+}
+
+button{
+margin-top:20px;
+padding:12px 30px;
+border:none;
+border-radius:30px;
+font-size:18px;
+cursor:pointer;
+background:white;
+color:#ff2d55;
+font-weight:bold;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+box-shadow:0 0 20px white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Hey V ❤️</h1>
+
+<p>Someone has something special for you...</p>
+
+<button onclick="nextPage()">Start 💌</button>
+
+</div>
+
+<script>
+
+function nextPage(){
+window.location.href="page2.html";
+}
+
+</script>
+
+</body>
+</html>
